@@ -17,7 +17,7 @@ from Structures.Structures import CompanyPolicy, RepoInfo, CommitInfo, Issue, Ag
 from utils.utils import debug_print , log_llm , sample_repo_files
 from config import load_config 
 
-from Llm.llm import call_hf_llm
+from llm import call_hf_llm
 
 config = load_config()
 
