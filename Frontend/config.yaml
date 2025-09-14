@@ -1,0 +1,18 @@
+# Configuration for the Code Review Agent System
+
+git:
+  api_token: "wegrhtf"
+  api_base_url: ""
+  org: "2345rt"
+
+general:
+  polling_interval: 300
+  debug_mode: false
+  local_mode: false
+
+local:
+  repos_path: "test_repos"
+
+model:
+  name: "gpt-3.5-turbo"
+  api_token: ""
